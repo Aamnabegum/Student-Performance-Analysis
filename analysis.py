@@ -1,11 +1,11 @@
-'''import pandas as pd
+import pandas as pd
 
 df = pd.read_csv("data/students.csv")
 
-print(df.head())'''
+print(df.head())
 
 
-'''import pandas as pd
+import pandas as pd
 
 df = pd.read_csv("data/students.csv")
 
@@ -19,9 +19,9 @@ print("\nDATA TYPES")
 print(df.info())
 
 print("\nSTATISTICS")
-print(df.describe())'''
+print(df.describe())
 
-'''import pandas as pd
+import pandas as pd
 
 df = pd.read_csv("data/students.csv")
 
@@ -44,9 +44,9 @@ print("\nHighest Percentage")
 print(df["percentage"].max())
 
 print("\nLowest Percentage")
-print(df["percentage"].min())'''
+print(df["percentage"].min())
 
-'''import pandas as pd
+import pandas as pd
 
 df = pd.read_csv("data/students.csv")
 
@@ -105,7 +105,7 @@ print(
             "percentage"
         ]
     ].head(10)
-)'''
+)
 
 import pandas as pd
 import matplotlib.pyplot as plt
